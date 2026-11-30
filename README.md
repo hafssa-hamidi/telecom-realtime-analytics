@@ -71,7 +71,4 @@ In each script, update:
 - Writing streaming results to a relational database with `foreachBatch` and JDBC
 - Managing checkpoints and output modes (`complete`, `append`) in Spark
 
-## Author
 
-**Hafssa Hamidi** – Software engineer (ENSA Marrakech), M2 student at Université de Lorraine
-[LinkedIn](https://www.linkedin.com/in/hafssa-hamidi-0a7593204)
